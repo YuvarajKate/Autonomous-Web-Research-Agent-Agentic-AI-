@@ -1,0 +1,7 @@
+services:
+  crewai-research-agent:
+    container_name: crewai-research-agent
+    build: ./app
+    env_file:
+      - .env
+   
